@@ -1,0 +1,22 @@
+{
+  "name": "livestore-node-devtools-repro",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@effect/cluster": "0.56.0",
+    "@livestore/adapter-node": "0.4.0-dev.22",
+    "@livestore/livestore": "0.4.0-dev.22",
+    "@livestore/sync-cf": "0.4.0-dev.22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "bun src/main.ts"
+  }
+}
